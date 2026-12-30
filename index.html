@@ -5,9 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TO DO List</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
-<body id="body">
+<body>
 
     <div class="container">
         <h1>TO DO List</h1>
@@ -21,12 +20,17 @@
     <div class="form-container">
        <input type="text" id="input" placeholder="Add a new task">
         <button id="add-btn">Add</button>
+        <div class="priority">
+            <label><input type='radio'name="priority" value="low"> Low</label>
+            <label><input type='radio'name="priority" value="medium"> Medium</label>
+            <label><input type='radio'name="priority" value="high"> High</label>
+        </div>
     </div>
     <div class="list-container">
         <ul id="list">
         </ul>
         <button id="clear-btn">Clear All</button>
     </div>
-
+<script src="script.js" defer></script>
 </body>
 </html>
