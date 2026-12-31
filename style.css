@@ -90,3 +90,6 @@ input[type="text"]{
     background: linear-gradient(180deg, rgb(253, 164, 199), #acd3ff);  
 
 }
+#list{
+    font-size: 20px;
+}
