@@ -1,19 +1,26 @@
 document.getElementById('add-btn').addEventListener('click', function() {
     const input = document.getElementById('input');
     const value = input.value.trim();
-    if(input==" "){
+     const pri = document.querySelector('input[name="priority"]:checked');
+    if(!pri){
+        alert("Select the priority");
+        return;
+    }
+    priority = pri.value;
+    if(value==""){
         alert("Please enter a task");
         return;
     }
     else{
         listItem = document.createElement('li');
-        listItem.textContent = value;
+        listItem.textContent = value +" "+"-"+"'"+ priority+"'";
         document.getElementById('list').appendChild(listItem);
         const deleteButton = document.createElement('button');
         deleteButton.className = 'delete-btn';
         deleteButton.textContent = 'Done';
         listItem.appendChild(deleteButton);
     }
+   
 });
 
 const list = document.getElementById('list');

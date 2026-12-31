@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(213, 216, 216);
+    background-color: rgb(208, 225, 225);
 }
 .container{
     padding: 3px;
@@ -66,4 +66,27 @@ input[type="text"]{
     height:30px;
     width:70px;
     background-color: rgb(204, 226, 247);
+}
+#add-btn:hover{
+    cursor: pointer;
+    background: linear-gradient(180deg, rgb(255, 192, 217), #c4defc);  
+
+}
+#clear-btn{
+    background: linear-gradient(180deg, rgb(255, 192, 217), #c4defc);  
+    size: 15px;
+    border: 1.5px solid;
+    border-radius: 5px;
+}
+#clear-btn:hover{
+    cursor: pointer;
+}
+.list-container{
+    border: solid;
+    height: auto;
+    width: 550px;
+    margin: 20px;
+    padding :10px;
+    background: linear-gradient(180deg, rgb(253, 164, 199), #acd3ff);  
+
 }
